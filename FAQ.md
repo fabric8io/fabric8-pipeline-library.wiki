@@ -31,7 +31,8 @@ Pipelines can be tested on the local installation of [fabric8](https://github.co
 
 ### 4. If you want to rebuild your PR pipeline Job ?
 
- You can start the build again by doing an empty with the following command `git commit -m 'fix(ci): dummy commit' --allow-empty` and then squash this commit later or ping folks on the [fabric8-cd](https://chat.openshift.io/developers/channels/fabric8-cd) channel for help.
+ * You can start the build again by doing an empty commit with the following command `git commit -m 'fix(ci): dummy commit' --allow-empty` and push it and later you can squash this commit
+ * Ping folks on the [fabric8-cd](https://chat.openshift.io/developers/channels/fabric8-cd) channel for help.
 
 
 
