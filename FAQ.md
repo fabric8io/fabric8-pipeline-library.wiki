@@ -6,10 +6,10 @@ This is a manual step once basically we import github orgs; then the jenkins git
 
 In the below image you can see an example for adding https://github.com/fabric8-ui github organization.
 
-[repository_discovery](https://imagebin.ca/v/3jVfFDmAXYx8)
-[branch_discovery](https://imagebin.ca/v/3jVfXdryNDow)
+[[images/repository_discovery.png]]
+[[images/branch_discovery.png]]
 
-### 2. How do we test the pipeline code ?
+### 2. How do you test the pipeline code ?
 
 For eg. you modified getBranch() method in [Utils.grrovy](https://github.com/fabric8io/fabric8-pipeline-library/blob/master/src/io/fabric8/Utils.groovy#L321)
 
