@@ -34,5 +34,16 @@ Pipelines can be tested on the local installation of [fabric8](https://github.co
  * You can start the build again by doing an empty commit with the following command `git commit -m 'fix(ci): dummy commit' --allow-empty` and push it and later you can squash this commit
  * Ping folks on the [fabric8-cd](https://chat.openshift.io/developers/channels/fabric8-cd) channel for help.
 
+### 5. Want to know how the github org configuration is setup for OSIO ?
+https://github.com/fabric8io/fabric8-generator/blob/master/src/main/resources/io/fabric8/forge/generator/kubernetes/github-org-job-config.xml
+
+### 6. If you want to know the list of plugins and which version is installed in Fabric8/OSIO Jenkins ?
+https://github.com/fabric8io/openshift-jenkins-s2i-config/blob/master/plugins.txt
+
+### 7. Which base image is used by fabric8 and OSIO Jenkins ?
+https://github.com/fabric8-jenkins/jenkins-openshift-base
+
+### 8. Link to the jenkins configuration which includes 'script approval', 'global configuration' etc
+https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/apps/jenkins/src/main/fabric8/openshift-cm.yml
 
 
