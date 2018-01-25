@@ -45,5 +45,6 @@ https://github.com/fabric8-jenkins/jenkins-openshift-base
 
 ### 8. Link to the jenkins configuration which includes 'script approval', 'global configuration' etc
 https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/apps/jenkins/src/main/fabric8/openshift-cm.yml
-
+### 9. Where are the slave images for our pipeline ? 
+https://github.com/fabric8io-images
 
